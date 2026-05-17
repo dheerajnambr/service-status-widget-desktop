@@ -1,0 +1,17 @@
+[Unit]
+Description=Desktop status glass widget (GTK)
+After=graphical-session.target
+Wants=graphical-session.target
+PartOf=graphical-session.target
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+Environment=DESKTOP_STATUS_ROOT=@INSTALL_ROOT@
+Environment=DESKTOP_STATUS_BACKEND=gtk
+ExecStartPre=/bin/sleep 3
+ExecStart=@INSTALL_ROOT@/bin/start-desktop-status.sh
+ExecStop=@INSTALL_ROOT@/bin/stop-desktop-status.sh
+
+[Install]
+WantedBy=graphical-session.target

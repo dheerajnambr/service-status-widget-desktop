@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Desktop Status Glass
+Comment=Frosted glass: public/LAN IP and service status (GTK)
+Exec=env DESKTOP_STATUS_BACKEND=gtk @INSTALL_ROOT@/bin/start-desktop-status.sh
+Hidden=false
+NoDisplay=false
+X-GNOME-Autostart-enabled=true
+X-GNOME-Autostart-Delay=3

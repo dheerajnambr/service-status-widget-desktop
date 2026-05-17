@@ -1,0 +1,7 @@
+[Unit]
+Description=Refresh desktop status data (IP + service)
+
+[Service]
+Type=oneshot
+Environment=DESKTOP_STATUS_ROOT=@INSTALL_ROOT@
+ExecStart=@INSTALL_ROOT@/bin/desktop-status.sh
